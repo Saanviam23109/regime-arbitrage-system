@@ -1,4 +1,4 @@
-# Regime-Aware Statistical Arbitrage System
+# Regime-Aware Statistical Arbitrage Framework
 
 A production-grade quantitative trading system that combines cointegration analysis, dynamic hedge ratio estimation, market regime detection, and risk-managed backtesting into a single end-to-end framework.
 
@@ -98,8 +98,14 @@ python main.py
 ## Research Context
 This system directly applies the same quantitative frameworks used in my biophotonics research — signal extraction from noisy time-series data, statistical hypothesis testing, and uncertainty quantification — to systematic financial markets analysis.
 
+## Limitations
+1. Transaction cost model is simplified and does not include slippage or market impact
+2. Results are based on in-sample data and may be sensitive to parameter selection
+3. Regime classification depends on clustering assumptions and may not generalize across all market conditions
+4. Real-world execution constraints (latency, liquidity) are not modeled
+
 ## Part of a Quantitative Finance Project Series
 1. [Pairs Trading Signal Detector](https://github.com/Saanviam23109/pairs-trading-signal) — foundational cointegration and z-score signal generation
 2. [Market Regime Detector](https://github.com/Saanviam23109/market-regime-detector) — K-Means regime classification
 3. [Monte Carlo Risk Simulator](https://github.com/Saanviam23109/monte-carlo-simulator) — portfolio risk quantification
-4. **Regime-Aware Statistical Arbitrage System** (this project) — complete end-to-end integration
+4. **Regime-Aware Statistical Arbitrage Framework** (this project) — complete end-to-end integration
